@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Global defaults for the site */
+html, body, #root {
+  height: 100%;
+}
